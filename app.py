@@ -16,7 +16,7 @@ app = Flask(__name__)
 CORS(app)
 
 app.config['MAX_CONTENT_LENGTH'] = 50 * 1024 * 1024
-UPLOAD_FOLDER   = Path("static/uploads")
+UPLOAD_FOLDER   = Path("static/uploads")    
 COMPRESS_FOLDER = Path("static/compressed")
 ALLOWED_EXT     = {".jpg", ".jpeg", ".png", ".webp", ".bmp", ".tiff"}
 
